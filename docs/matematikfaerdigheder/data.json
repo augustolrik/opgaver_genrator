@@ -1,0 +1,1223 @@
+{
+  "grades": [
+    {
+      "grade": 1,
+      "topics": [
+        {
+          "name": "Titalssystem",
+          "skills": [
+            "Titalstælling",
+            "Hundredtavlens tal",
+            "Placering i hundredtavle",
+            "Tiere og enere",
+            "Største trecifrede tal",
+            "Byg største tal af tre cifre",
+            "Læg ti til"
+          ]
+        },
+        {
+          "name": "Rækkefølge",
+          "skills": [
+            "Sorter tocifrede tal",
+            "Sorter trecifrede tal",
+            "Talfølge med spring på tre",
+            "Tallinje med totrinsskala",
+            "Voksende billedantal"
+          ]
+        },
+        {
+          "name": "Mængder og gruppering",
+          "skills": [
+            "Tæl små prikmængder",
+            "Tæl grupperede prikker",
+            "Find færrest klodser",
+            "Forskel mellem møntbeløb",
+            "Forskel mellem grupperede antal"
+          ]
+        },
+        {
+          "name": "Talord og talsymboler",
+          "skills": [
+            "Næstsidst i en kø"
+          ]
+        },
+        {
+          "name": "Addition",
+          "skills": [
+            "Addition på tallinje",
+            "Små plusstykker",
+            "Tre led",
+            "Plus over ti",
+            "Yderligere plus over ti",
+            "Plus med tocifret led",
+            "Manglende led",
+            "Manglende led i større sum",
+            "Plus på femtrinsskala",
+            "Find manglende del af helhed",
+            "Omvendt sammenligning",
+            "Vælg sandt plusudsagn"
+          ]
+        },
+        {
+          "name": "Subtraktion",
+          "skills": [
+            "Minus på tallinje",
+            "Små minusstykker",
+            "Fjern enere",
+            "Manglende tal der trækkes fra",
+            "Yderligere manglende tal",
+            "Minus over ti",
+            "Forskel i penge",
+            "Antal givet væk",
+            "Find tidligere antal før tilføjelse",
+            "Find manglende del af helhed",
+            "Minus på forskudt tallinje",
+            "Minus på femtrinsskala"
+          ]
+        },
+        {
+          "name": "Optælling",
+          "skills": [
+            "Tæl markerede felter",
+            "Tæl alle felter",
+            "Tæl frem",
+            "Tæl tilbage",
+            "Lige store grupper"
+          ]
+        },
+        {
+          "name": "Regnestrategier",
+          "skills": [
+            "Fyld op til ti",
+            "Næsten dobbelt",
+            "Opløst addition",
+            "Vælg plus eller minus",
+            "Lighed med manglende tal",
+            "Giv væk og få flere",
+            "Træk fra og halver resten",
+            "Antal lige store grupper"
+          ]
+        },
+        {
+          "name": "Mønstre og tidlig algebra",
+          "skills": [
+            "Gentaget figurrække",
+            "Manglende figurer i mønster",
+            "Næste rumlige figur",
+            "Voksende kvadrater",
+            "Figurvægt med tre enheder",
+            "Figurvægt med to enheder",
+            "Lige mange pr minut",
+            "Separate trekantfigurer af tre pinde"
+          ]
+        },
+        {
+          "name": "Geometriske egenskaber",
+          "skills": [
+            "Find tre hjørner",
+            "Find fire sider",
+            "Find ikke-trekanter",
+            "Find ikke-firkanter",
+            "Yderligere ikke-trekanter"
+          ]
+        },
+        {
+          "name": "Geometrisk tegning",
+          "skills": [
+            "Færdiggør rektangel",
+            "Tegn firkant",
+            "Tegn trekant",
+            "Vælg billede ovenfra",
+            "Spejl over lodret linje"
+          ]
+        },
+        {
+          "name": "Placering",
+          "skills": [
+            "Under en klods",
+            "Bag en klods",
+            "Nederst til venstre",
+            "Til venstre for en klods",
+            "Under et bord"
+          ]
+        },
+        {
+          "name": "Måling",
+          "skills": [
+            "Meter til centimeter",
+            "Kilo til gram",
+            "Passende tidsenhed",
+            "Sammenlign hele klokkeslæt",
+            "Passende vægtenhed"
+          ]
+        },
+        {
+          "name": "Statistik",
+          "skills": [
+            "Højeste søjle",
+            "Færrest i blandet samling",
+            "Aflæs søjlehøjde",
+            "Forbind tabel og diagram",
+            "Optæl og tegn søjler"
+          ]
+        },
+        {
+          "name": "Sandsynlighed",
+          "skills": [
+            "Mest sandsynlige type",
+            "Mest sandsynlige tal på lige stor spinner",
+            "Sammenlign andele i poser",
+            "Mest sandsynlige type i samling",
+            "Uafhængige fair terningekast"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 2,
+      "topics": [
+        {
+          "name": "Titalssystem",
+          "skills": [
+            "Opløst tal: hundreder, tiere og enere",
+            "Mindste firecifrede tal fra et udvalg med gentagne cifre",
+            "Talplacering i hundredtavle",
+            "Læg tre tiere til",
+            "Træk en tier fra",
+            "Find tusindcifferet i et femcifret tal"
+          ]
+        },
+        {
+          "name": "Rækkefølge",
+          "skills": [
+            "Talplacering på tallinje",
+            "Talplacering med få kendte punkter",
+            "Talplacering med femtrinsskala",
+            "Manglende tal inde i en talfølge",
+            "Manglende første tal i en talfølge"
+          ]
+        },
+        {
+          "name": "Mængder og gruppering",
+          "skills": [
+            "Dobbelt antal",
+            "Halvdelen af et møntbeløb",
+            "Restbeløb efter to køb",
+            "Del penge ligeligt i to grupper",
+            "Del penge ligeligt i tre grupper"
+          ]
+        },
+        {
+          "name": "Addition",
+          "skills": [
+            "Addition med tocifrede tal",
+            "Addition over en tier",
+            "Addition over en hundreder",
+            "Addition med trecifrede tal",
+            "Addition med tierovergang",
+            "Addition med overgang til tusind",
+            "Addition med flere overgange",
+            "Omvendt sammenligningshistorie",
+            "Vælg sande udsagn om addition"
+          ]
+        },
+        {
+          "name": "Subtraktion",
+          "skills": [
+            "Subtraktion over en tier",
+            "Subtraktion med tocifrede tal",
+            "Subtraktion med trecifrede tal",
+            "Forskel tæt ved hundrede",
+            "Subtraktion med tierovergang",
+            "Subtraktion fra en hel tier",
+            "Subtraktion over en hundreder",
+            "Manglende del af et samlet antal",
+            "Vælg sande udsagn om subtraktion"
+          ]
+        },
+        {
+          "name": "Multiplikation",
+          "skills": [
+            "Enkelt gangestykke",
+            "Gangestykke med små faktorer",
+            "Produkt med nul blandt flere faktorer",
+            "Tæl lige store grupper",
+            "Vælg regneudtryk til lige store grupper"
+          ]
+        },
+        {
+          "name": "Division",
+          "skills": [
+            "Halver et pengebeløb",
+            "Del et antal ligeligt mellem tre",
+            "Division med en",
+            "Division med fem",
+            "Antal varer ud fra pris og samlet beløb"
+          ]
+        },
+        {
+          "name": "Regnestrategier",
+          "skills": [
+            "Forbind sum med opløst tocifret led",
+            "Næsten dobbelt som dobbelt plus en",
+            "Gange og gentagen addition",
+            "Flere produkter og gentagen addition",
+            "Produkt med en faktor opløst i faktorer",
+            "Produkt med tier og enere",
+            "Næsten dobbelt som næste dobbelt minus en",
+            "Lige store rækker og halvdelen af det samlede antal"
+          ]
+        },
+        {
+          "name": "Algebra ikonisk",
+          "skills": [
+            "Sammensæt to ækvivalente figurvægte",
+            "To gange en figurvægt",
+            "Tre gange en figurvægt",
+            "Voksende trekantmønster af enhedskvadrater",
+            "Ind-ud-tabel med voksende antal",
+            "Figurrækkefølge med voksende gentagelser",
+            "Fortsæt trekantkæde med fælles sider"
+          ]
+        },
+        {
+          "name": "Algebra symbolsk",
+          "skills": [
+            "Manglende additionsled",
+            "Manglende tal i parret tabel",
+            "Manglende faktor til prikgrupper",
+            "Manglende divisor til prikgrupper",
+            "Aftagende talfølge",
+            "Manglende tal med regneudtryk på begge sider"
+          ]
+        },
+        {
+          "name": "Geometriske egenskaber",
+          "skills": [
+            "Tæl sider i polygon",
+            "Sammenlign arealer med enhedsfelter",
+            "Find figurer med fire hjørner",
+            "Find ligedannede figurer",
+            "Find figurer med en ret vinkel"
+          ]
+        },
+        {
+          "name": "Geometrisk tegning",
+          "skills": [
+            "Tegn en trekant",
+            "Tegn en firkant med parvis lige lange sider",
+            "Tegn en ligebenet trekant",
+            "Færdiggør et kvadrat ud fra en side",
+            "Tegn en retvinklet trekant"
+          ]
+        },
+        {
+          "name": "Placering og flytning",
+          "skills": [
+            "Spejl et mønster på kvadratnet",
+            "Tegn to spejlingsakser",
+            "Tegn en spejlingsakse",
+            "Vælg korrekt spejling over vandret linje",
+            "Find mønstre med spejlingssymmetri"
+          ]
+        },
+        {
+          "name": "Måling",
+          "skills": [
+            "Timer til minutter",
+            "Kilogram til gram",
+            "Konstruer en bestemt længde i centimeter",
+            "Sammenlign vægte i gram og kilogram",
+            "Udled tårnhøjde ud fra ens klodser"
+          ]
+        },
+        {
+          "name": "Statistik",
+          "skills": [
+            "Aflæs søjlehøjde",
+            "Find kategori ud fra værdi på en totrinsskala",
+            "Forbind tabel og søjlediagram",
+            "Aflæs et punkt på en kurve",
+            "Optæl klodser og tegn søjler"
+          ]
+        },
+        {
+          "name": "Sandsynlighed",
+          "skills": [
+            "Sammenlign poser med forskellige antal kugler",
+            "Find mest sandsynlige type i en samlet skål",
+            "Uafhængighed af gentagne fair terningekast",
+            "Tilføj kugler indtil to udfald er lige sandsynlige",
+            "Antal kombinationer med et valg fra hver af to grupper"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 3,
+      "topics": [
+        {
+          "name": "Titalsystem",
+          "skills": [
+            "Ciferværdi",
+            "Talændring",
+            "Midtpunkt",
+            "Afrunding",
+            "Decimaltalsorden"
+          ]
+        },
+        {
+          "name": "Addition",
+          "skills": [
+            "Toledssum",
+            "Treledssum",
+            "Pladsværdi",
+            "Tierovergang",
+            "Nulpositioner",
+            "Hundredovergang",
+            "Tusindovergang",
+            "Forskellig talbredde",
+            "Tekst og talrelationer"
+          ]
+        },
+        {
+          "name": "Subtraktion",
+          "skills": [
+            "Hovedregning",
+            "Tierlån",
+            "Flere cifre",
+            "Nulpositioner",
+            "Lån over nul",
+            "Flere lån",
+            "Kompensation",
+            "Tekst med flere trin"
+          ]
+        },
+        {
+          "name": "Multiplikation",
+          "skills": [
+            "Tierfaktor",
+            "Tabel",
+            "Nulfaktor",
+            "Tocifrede faktorer",
+            "Regningsart i tekst",
+            "Pris og antal"
+          ]
+        },
+        {
+          "name": "Division",
+          "skills": [
+            "Enhedsdivisor",
+            "Tabel",
+            "Tierdivisor",
+            "Regningsart i tekst",
+            "Overslag og ligedeling"
+          ]
+        },
+        {
+          "name": "Decimaltal",
+          "skills": [
+            "Tallinje",
+            "Decimaladdition",
+            "Ulige decimalbredde",
+            "Sammenligning",
+            "Decimalopdeling",
+            "Halvering"
+          ]
+        },
+        {
+          "name": "Visuelle brøker",
+          "skills": [
+            "Del og helhed",
+            "Brøknotation",
+            "Cirkelandel",
+            "Visuel addition",
+            "Visuel subtraktion",
+            "Sammensat figurandel",
+            "Farveandel",
+            "Ens brøkdele"
+          ]
+        },
+        {
+          "name": "Symbolske brøker",
+          "skills": [
+            "Ækvivalensmønster",
+            "Forlængelse",
+            "Forkortelse",
+            "Brøkinterval",
+            "Brøktallinje",
+            "Brøkaddition",
+            "Afstand til en"
+          ]
+        },
+        {
+          "name": "Visuel algebra",
+          "skills": [
+            "Figurmønster",
+            "Vægtforhold",
+            "Balance",
+            "Billedligning",
+            "Ukendt gruppestørrelse",
+            "Voksende mønster"
+          ]
+        },
+        {
+          "name": "Symbolsk algebra",
+          "skills": [
+            "Manglende led",
+            "Enkel ligning",
+            "Totrinsligning",
+            "Gentagen addition",
+            "Lighedsbalance",
+            "Omvendte regnetrin"
+          ]
+        },
+        {
+          "name": "Geometriske egenskaber",
+          "skills": [
+            "Rumfigurnavne",
+            "Fladetyper",
+            "Rumfigurflader",
+            "Grundflade"
+          ]
+        },
+        {
+          "name": "Geometrisk tegning",
+          "skills": [
+            "Rumlig repræsentation",
+            "Synsvinkler",
+            "Projektioner",
+            "Isometrisk tegning",
+            "Arbejdstegning"
+          ]
+        },
+        {
+          "name": "Placering og flytning",
+          "skills": [
+            "Kortfelt",
+            "Kortaflæsning",
+            "Punktplacering",
+            "Koordinataflæsning",
+            "Koordinatfigur"
+          ]
+        },
+        {
+          "name": "Måling",
+          "skills": [
+            "Omkreds",
+            "Arealkvadratenhed",
+            "Sammensat areal",
+            "Arealækvivalens",
+            "Areal og omkreds"
+          ]
+        },
+        {
+          "name": "Statistik",
+          "skills": [
+            "Gruppeaflæsning",
+            "Dataserier",
+            "Ændring i diagram",
+            "Tærskelaflæsning",
+            "Diagramfremstilling"
+          ]
+        },
+        {
+          "name": "Sandsynlighed",
+          "skills": [
+            "Hyppighed",
+            "Andelssammenligning",
+            "Uafhængige træk",
+            "Lige chance",
+            "Rækkefølger"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 4,
+      "topics": [
+        {
+          "name": "Decimaltal og brøker",
+          "skills": [
+            "Genkend decimaltal blandt tal og brøker",
+            "Genkend decimaltal med komma",
+            "Skeln mellem decimaltal, brøk og hele tal",
+            "Placér decimaltal på tallinje med ikke-nul start",
+            "Aflæs tiendedele på tallinje",
+            "Sorter decimaltal",
+            "Udfyld talfølger med tiendedele",
+            "Skriv brøkdelen af farvede cirkeldele",
+            "Farv en halvdel",
+            "Farv en fjerdedel",
+            "Farv en tredjedel",
+            "Farv tre fjerdedele",
+            "Konstruér en firkant og vis en fjerdedel",
+            "Sorter brøker"
+          ]
+        },
+        {
+          "name": "Addition",
+          "skills": [
+            "Læg to hele tal sammen",
+            "Læg flere hele tal sammen",
+            "Find omkreds med halve meter",
+            "Læg mængder med halve liter sammen"
+          ]
+        },
+        {
+          "name": "Subtraktion",
+          "skills": [
+            "Find udgiften ud fra startbeløb og rest",
+            "Find resterende masse",
+            "Træk tre- og firecifrede tal fra",
+            "Subtraktion med nuller og veksling"
+          ]
+        },
+        {
+          "name": "Multiplikation",
+          "skills": [
+            "Gangetabeller",
+            "Gang med tiere og hundreder",
+            "Gang flercifret tal med et ciffer",
+            "Gang med runde tiere",
+            "Skriv gangestykke ud fra lige store grupper",
+            "Løs tekstproblem med lige store grupper"
+          ]
+        },
+        {
+          "name": "Division",
+          "skills": [
+            "Skriv division ved ligelig fordeling",
+            "Find beløb pr. dag",
+            "Division som omvendt gange",
+            "Division med ét ciffer og tal divideret med sig selv",
+            "Del tocifrede tal",
+            "Del trecifrede tal"
+          ]
+        },
+        {
+          "name": "Algebra",
+          "skills": [
+            "Vælg tal ved en streng ulighed",
+            "Udfyld en tabel med to gange x",
+            "Find ukendt faktor",
+            "Løs en simpel gangesammenhæng",
+            "Find hele tal, der opfylder en gangeulighed"
+          ]
+        },
+        {
+          "name": "Geometriske egenskaber og sammenhænge",
+          "skills": [
+            "Genkend ret og spids vinkel",
+            "Tegn stump vinkel",
+            "Tegn kvadrat",
+            "Tegn rektangel",
+            "Tegn rombe",
+            "Tegn trapez"
+          ]
+        },
+        {
+          "name": "Geometrisk tegning",
+          "skills": [
+            "Tegn klodsemodel set forfra som omrids",
+            "Tegn klodsemodel set oppefra som omrids",
+            "Tegn en isometrisk kopi på priknet",
+            "Mål højder og sidelængder med lineal"
+          ]
+        },
+        {
+          "name": "Placeringer og flytninger",
+          "skills": [
+            "Tegn lukket figur gennem koordinater",
+            "Afsæt og aflæs punkter med x større end y",
+            "Afsæt og aflæs punkter med x lig y"
+          ]
+        },
+        {
+          "name": "Måling",
+          "skills": [
+            "Find rektanglets areal og omkreds",
+            "Mål og beregn areal af rektangel og diagonale halvdele samt omkreds",
+            "Find trapezareal på enhedsnet"
+          ]
+        },
+        {
+          "name": "Statistik",
+          "skills": [
+            "Aflæs største og mindste søjleværdi",
+            "Aflæs en søjle og forskellen mellem søjler",
+            "Beregn gennemsnit af søjleværdier"
+          ]
+        },
+        {
+          "name": "Sandsynlighed",
+          "skills": [
+            "Sammenlign lige store chancer",
+            "Find største chance på sektorhjul",
+            "Find mindste chance på sektorhjul",
+            "Vurder næste uafhængige drej efter gentagelser",
+            "Sammenlign chancer efter en farve ikke er forekommet",
+            "Skriv en chance som antal gunstige ud af alle felter"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 5,
+      "topics": [
+        {
+          "name": "Decimaltal, brøker og procent",
+          "skills": [
+            "Genkend decimaltal i blandede skrivemåder",
+            "Genkend decimaltal med nul efter komma",
+            "Genkend en brøk",
+            "Genkend brøk blandt decimaltal og negative tal",
+            "Sammenlign decimaltal med forskellige cifferpladser",
+            "Sammenlign heltal med decimalnotation",
+            "Sammenlign tiendedele og hundrededele",
+            "Sammenlign to forskellige decimalværdier",
+            "Omskriv et decimaltal til en almindelig brøk",
+            "Omskriv endnu et decimaltal til en almindelig brøk",
+            "Omskriv et decimaltal til blandet tal",
+            "Brøkdel af farvet rektangel",
+            "Brøkdel af farvet sammensat figur",
+            "Brøkdel af lodret opdelt bånd",
+            "Brøkdel af vandret opdelt bånd"
+          ]
+        },
+        {
+          "name": "Negative tal",
+          "skills": [
+            "Genkend positive hele tal",
+            "Genkend negative hele tal",
+            "Aflæs negativt tal på tallinje",
+            "Aflæs tal på tallinje med halve enheder",
+            "Sæt negative tal i rækkefølge",
+            "Skeln mellem negativt fortegn og regnetegn",
+            "Negativt plus positivt tal",
+            "Negativt plus positivt tal med større absolutværdi",
+            "Positivt plus negativt tal",
+            "Yderligere positivt plus negativt tal",
+            "Subtraktion giver negativt resultat",
+            "Yderligere subtraktion giver negativt resultat",
+            "Større subtraktion giver negativt resultat",
+            "Subtraktion tæt ved nul"
+          ]
+        },
+        {
+          "name": "Addition",
+          "skills": [
+            "Addition med hele tal",
+            "Addition med trecifrede tal",
+            "Addition med tierovergang",
+            "Addition med firecifret led",
+            "Addition med tre led",
+            "Addition med tre større led",
+            "Beregn tidsforskel over flere timer"
+          ]
+        },
+        {
+          "name": "Subtraktion",
+          "skills": [
+            "Subtraktion med hele tal",
+            "Subtraktion med trecifrede tal",
+            "Subtraktion med veksling",
+            "Subtraktion med flere vekslinger",
+            "Subtraktion over nul",
+            "Subtraktion med firecifret tal",
+            "Restmængde med kilogram og gram"
+          ]
+        },
+        {
+          "name": "Multiplikation",
+          "skills": [
+            "Tabelfaktum",
+            "Etcifret gange tocifret tal",
+            "Produkt af fire faktorer",
+            "Etcifret gange større tocifret tal",
+            "Tocifret gange tocifret tal",
+            "Endnu et tocifret produkt",
+            "Etcifret gange trecifret tal",
+            "Tocifret gange trecifret tal",
+            "Gange med ti",
+            "Find nødvendig strimmellængde ud fra væggens mål"
+          ]
+        },
+        {
+          "name": "Division",
+          "skills": [
+            "Division i tabellen",
+            "Tocifret division",
+            "Division med ti",
+            "Tocifret division uden veksling",
+            "Trecifret division uden veksling",
+            "Trecifret division uden veksling med flere cifre",
+            "Trecifret division med veksling",
+            "Trecifret division med flere vekslinger",
+            "Division med nul i dividenden",
+            "Find malingmængde ud fra areal og dækkeevne"
+          ]
+        },
+        {
+          "name": "Decimaltal",
+          "skills": [
+            "Addition af decimaltal",
+            "Addition med forskelligt antal decimaler",
+            "Addition af tre decimaltal",
+            "Heltal minus decimaltal",
+            "Decimalsubtraktion med veksling",
+            "Decimalsubtraktion med flere vekslinger",
+            "Etcifret heltal gange decimaltal",
+            "Tocifret heltal gange decimaltal",
+            "Decimaltal gange ti",
+            "Decimaltal divideret med etcifret heltal",
+            "Yderligere decimaldivision",
+            "Decimaltal divideret med ti"
+          ]
+        },
+        {
+          "name": "Brøker",
+          "skills": [
+            "Addition af fjerdedele",
+            "Addition med fælles nævner",
+            "Yderligere addition med fælles nævner",
+            "Subtraktion med fælles nævner",
+            "Yderligere subtraktion med fælles nævner",
+            "Subtraktion af niendedele",
+            "Heltal gange enhedsbrøk med helt resultat",
+            "Heltal gange en tredjedel",
+            "Heltal gange en fjerdedel",
+            "Enhedsbrøkdel af beløb",
+            "Tre femtedele af beløb",
+            "En fjerdedel af beløb",
+            "To syvendedele af beløb"
+          ]
+        },
+        {
+          "name": "Algebra",
+          "skills": [
+            "Additionstabel med manglende output",
+            "Additionstabel med manglende input",
+            "Subtraktionstabel med manglende input",
+            "Subtraktionstabel med manglende output",
+            "Subtraktionstabel med resultat nul",
+            "Lineær regneregel med gange og minus",
+            "Yderligere output fra lineær regneregel",
+            "Større input i lineær regneregel",
+            "Yderligere større input i lineær regneregel",
+            "Ligning med addition",
+            "Yderligere ligning med addition",
+            "Ligning med koefficient og konstant",
+            "Ligning med ubekendt som andet led",
+            "Vælg ligning til en enhedsprishistorie"
+          ]
+        },
+        {
+          "name": "Geometriske egenskaber og sammenhænge",
+          "skills": [
+            "Parallelle skrå linjer",
+            "Vinkelret på en skrå linje",
+            "Genkend stump vinkel fra gradtal",
+            "Genkend ret vinkel fra gradtal",
+            "Genkend spids vinkel fra gradtal",
+            "Rektangel der ikke er kvadrat",
+            "Parallelogram uden rette vinkler",
+            "Genkend trekant",
+            "Genkend kvadrat"
+          ]
+        },
+        {
+          "name": "Geometrisk tegning",
+          "skills": [
+            "Find længde ved at trække to margener fra total",
+            "Find summen af to margener",
+            "Omsæt længde med forholdet en til to",
+            "Aflæs angivet målestoksforhold",
+            "Aflæs lineal og omsæt plantens målestok",
+            "Aflæs kortets målestok",
+            "Aflæs kortlineal og omsæt til meter"
+          ]
+        },
+        {
+          "name": "Placering og flytninger",
+          "skills": [
+            "Aflæs første punkt i koordinatsystem",
+            "Aflæs andet punkt i koordinatsystem",
+            "Aflæs tredje punkt i koordinatsystem",
+            "Indsæt punkt med positive koordinater",
+            "Indsæt punkt med negativ x-koordinat",
+            "Indsæt punkt med to negative koordinater",
+            "Indsæt endnu et positivt punkt",
+            "Find manglende koordinat på vandret linje"
+          ]
+        },
+        {
+          "name": "Måling",
+          "skills": [
+            "Omkreds af sammensat retvinklet figur fra enhedsreference",
+            "Rektanglets areal i enhedsfelter",
+            "Trekantens areal fra grundlinje og højde",
+            "Rumfang af terning med meterkanter",
+            "Vandhøjde ved halvt rumfang og omregning til centimeter",
+            "Find kassens højde ud fra længde bredde og rumfang"
+          ]
+        },
+        {
+          "name": "Statistik",
+          "skills": [
+            "Aflæs første punkt på kurve med brudt akse",
+            "Find to ens værdier på kurve",
+            "Aflæs værdi mellem hovedinddelinger",
+            "Aflæs sidste punkt på kurve",
+            "Find forskel mellem slutværdi og startværdi",
+            "Optæl hyppighed for nul",
+            "Optæl hyppighed for en",
+            "Optæl hyppighed for to",
+            "Optæl hyppighed for tre",
+            "Optæl hyppighed for fire",
+            "Beregn procentdel med nul eller en time"
+          ]
+        },
+        {
+          "name": "Sandsynlighed",
+          "skills": [
+            "Sammenlign sandsynlighed for to korttyper",
+            "Find mest sandsynlige korttype",
+            "Find mindst sandsynlige korttype",
+            "Antal ordnede udfald for summen tolv med to terninger",
+            "Antal ordnede udfald for summen syv",
+            "Samlet antal ordnede udfald med to terninger",
+            "Antal forskellige summer med to terninger",
+            "Mest sandsynlige sum med to terninger"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 6,
+      "topics": [
+        {
+          "name": "Decimaltal, brøk og procent",
+          "skills": [
+            "Aflæs decimal på tallinje",
+            "Skriv tal med pladsværdi",
+            "Udfyld decimal- og brøktabel",
+            "Omsæt mængde i tekst"
+          ]
+        },
+        {
+          "name": "Potenser, rødder og pi",
+          "skills": [
+            "Vælg cirklens arealformel",
+            "Vælg cirklens omkredsformel",
+            "Omskriv 10-potenser",
+            "Find manglende eksponent",
+            "Brøkdel som procent"
+          ]
+        },
+        {
+          "name": "Addition",
+          "skills": [
+            "Læg hele tal sammen",
+            "Læg priser sammen",
+            "Læg tider sammen"
+          ]
+        },
+        {
+          "name": "Subtraktion",
+          "skills": [
+            "Træk hele tal fra",
+            "Find penge tilbage",
+            "Find arbejdstid efter pauser"
+          ]
+        },
+        {
+          "name": "Multiplikation",
+          "skills": [
+            "Gang hele tal",
+            "Beregn samlet pris"
+          ]
+        },
+        {
+          "name": "Division",
+          "skills": [
+            "Divider hele tal",
+            "Del et beløb lige"
+          ]
+        },
+        {
+          "name": "Decimaltal",
+          "skills": [
+            "Regn med decimaler",
+            "Gang eller divider decimaler"
+          ]
+        },
+        {
+          "name": "Brøker",
+          "skills": [
+            "Udvid brøker",
+            "Forkort brøker",
+            "Find fælles nævner",
+            "Regn med brøker",
+            "Læs en farvet brøkfigur",
+            "Find brøkdel af et tal"
+          ]
+        },
+        {
+          "name": "Procent",
+          "skills": [
+            "Find spist og tilbage i procent",
+            "Læs farvet procentfigur",
+            "Find rød og hvid procent",
+            "Beregn salgspris",
+            "Find procent af tal"
+          ]
+        },
+        {
+          "name": "Negative tal",
+          "skills": [
+            "Regn med positive og negative tal",
+            "Gang negative tal",
+            "Læs temperatur"
+          ]
+        },
+        {
+          "name": "Algebra",
+          "skills": [
+            "Udfyld x-tabel",
+            "Løs ligninger",
+            "Vælg omkredsformel",
+            "Vælg arealformel",
+            "Indsæt og løs ligning, første gruppe",
+            "Indsæt og løs ligning, anden gruppe",
+            "Vælg ligning fra pris",
+            "Vælg ligning fra to beløb"
+          ]
+        },
+        {
+          "name": "Geometriske egenskaber og sammenhænge",
+          "skills": [
+            "Vælg net der kan foldes",
+            "Tæl flader på tetraeder",
+            "Vælg cylinderformel",
+            "Genkend cirkulære grundflader",
+            "Genkend krumme overflader",
+            "Skeln mellem prisme og kegle"
+          ]
+        },
+        {
+          "name": "Geometrisk tegning",
+          "skills": [
+            "Klassificér tegning",
+            "Flyt punkt til forsvindingspunkt",
+            "Vælg samme målestok",
+            "Omsæt målestok"
+          ]
+        },
+        {
+          "name": "Placeringer og flytninger",
+          "skills": [
+            "Vælg parallelle og vinkelrette linjer",
+            "Find spejlingsakse",
+            "Klassificér drejning og spejling"
+          ]
+        },
+        {
+          "name": "Måling",
+          "skills": [
+            "Aflæs radius og diameter",
+            "Beregn cirklens areal",
+            "Beregn omkreds",
+            "Beregn med diameter"
+          ]
+        },
+        {
+          "name": "Statistik",
+          "skills": [
+            "Gennemsnit, undergruppe, typetal og median",
+            "Find mest solgte",
+            "Find mindst solgte",
+            "Aflæs diagram, første gruppe",
+            "Aflæs diagram, anden gruppe"
+          ]
+        },
+        {
+          "name": "Sandsynlighed",
+          "skills": [
+            "Sammenlign kuglesandsynligheder",
+            "Forsøgsfrekvens",
+            "Procent ved to mønter",
+            "Tæl ruter",
+            "Afslut trædiagram"
+          ]
+        }
+      ]
+    },
+    {
+      "grade": 7,
+      "topics": [
+        {
+          "name": "Decimaltal, brøk og procent",
+          "skills": [
+            "Udfyld procent, decimal og brøk i tabel"
+          ]
+        },
+        {
+          "name": "Potenser, rødder og pi",
+          "skills": [
+            "Afrund pi",
+            "Vælg figurer hvor pi bruges",
+            "Omskriv 10-potenser",
+            "Vælg enhed for areal",
+            "Vælg enhed for rumfang"
+          ]
+        },
+        {
+          "name": "Multiplikation",
+          "skills": [
+            "Regn multiplikationer",
+            "Beregn mønter",
+            "Beregn flere mønter"
+          ]
+        },
+        {
+          "name": "Division",
+          "skills": [
+            "Regn divisioner",
+            "Del 110 kr",
+            "Del 183 kr"
+          ]
+        },
+        {
+          "name": "Decimaltal",
+          "skills": [
+            "Læg og træk decimaler",
+            "Gang og divider decimaler"
+          ]
+        },
+        {
+          "name": "Brøker",
+          "skills": [
+            "Forlæng brøker",
+            "Forkort brøker",
+            "Find fællesnævner",
+            "Regn brøker",
+            "Regn flere brøker"
+          ]
+        },
+        {
+          "name": "Procent",
+          "skills": [
+            "Blandet procentregning og moms",
+            "Procent på en årgang"
+          ]
+        },
+        {
+          "name": "Negative tal",
+          "skills": [
+            "Læg og træk negative tal",
+            "Gang og divider negative tal",
+            "Regn temperatur"
+          ]
+        },
+        {
+          "name": "Sammensatte beregninger",
+          "skills": [
+            "Regn sammensatte beregninger"
+          ]
+        },
+        {
+          "name": "Rente og vækst",
+          "skills": [
+            "Forklar kreditor og debitor",
+            "Beregn lånerente",
+            "Beregn opsparing med rente",
+            "Sammenlign afbetaling"
+          ]
+        },
+        {
+          "name": "Ligninger",
+          "skills": [
+            "Reducer udtryk",
+            "Hæv parenteser",
+            "Vælg ligningshandlinger",
+            "Løs ligninger"
+          ]
+        },
+        {
+          "name": "Formler og algebraiske udtryk",
+          "skills": [
+            "Skriv omkreds og areal",
+            "Find manglende tal",
+            "Beregn figurens mål",
+            "Skriv linjens ligning"
+          ]
+        },
+        {
+          "name": "Funktioner",
+          "skills": [
+            "Aflæs valutagraf",
+            "Tegn ret linje",
+            "Udfyld funktionsskema",
+            "Tegn funktionsgraf",
+            "Brug abonnementets formel"
+          ]
+        },
+        {
+          "name": "Geometriske egenskaber og sammenhænge",
+          "skills": [
+            "Vælg ligedannede figurer",
+            "Find målestoksforhold",
+            "Beregn omkreds og areal",
+            "Beregn rumfang"
+          ]
+        },
+        {
+          "name": "Geometrisk tegning",
+          "skills": [
+            "Tegn isometrisk klods",
+            "Aflæs afstand i perspektiv",
+            "Genkend arbejdstegninger",
+            "Læs projektionstegning"
+          ]
+        },
+        {
+          "name": "Placeringer og flytninger",
+          "skills": [
+            "Lav parallelforskydning",
+            "Lav spejling",
+            "Genkend drejning",
+            "Genkend sammensatte flytninger",
+            "Læs flytninger"
+          ]
+        },
+        {
+          "name": "Måling",
+          "skills": [
+            "Beregn rumfang",
+            "Find trekantens højde og areal",
+            "Omregn måleenheder"
+          ]
+        },
+        {
+          "name": "Statistik",
+          "skills": [
+            "Beregn deskriptorer",
+            "Læs ændringer i skovdiagram",
+            "Find størst vækst"
+          ]
+        },
+        {
+          "name": "Sandsynlighed",
+          "skills": [
+            "Sandsynlighed for samme øjne",
+            "Sandsynlighed for sum 2",
+            "Sandsynligheder og mulige udfald",
+            "Jævn sandsynlighed",
+            "Tegn tælletræ efter tre kast"
+          ]
+        }
+      ]
+    }
+  ]
+}

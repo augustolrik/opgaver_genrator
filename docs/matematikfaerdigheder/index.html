@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="En enkel oversigt over matematiske færdigheder fra 1. til 7. klasse.">
+  <meta name="theme-color" content="#133f39">
+  <title>Matematikfærdigheder</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><div class="wrap topbar-inner"><a class="brand" href="#start"><span class="brand-mark" aria-hidden="true">∑</span><span>Matematik<span class="brand-soft">færdigheder</span></span></a><span class="topbar-note">Et overblik til undervisningen</span></div></header>
+  <main id="start" class="wrap">
+    <section class="intro" aria-labelledby="page-title">
+      <div class="intro-copy"><p class="eyebrow"><span></span> FRA 1. TIL 7. KLASSE</p><h1 id="page-title">Matematik,<br><em>et skridt ad gangen.</em></h1><p class="lead">Find de færdigheder, eleverne kan øve. Vælg et klassetrin, og gå på opdagelse i emnerne.</p><a class="intro-link" href="#oversigt">Se færdighederne <span aria-hidden="true">↓</span></a></div>
+      <div class="illustration" aria-hidden="true"><div class="illus-grid"></div><span class="illus-circle">½</span><span class="illus-square">×</span><span class="illus-triangle"></span><span class="illus-number">1, 2, 3...</span><span class="illus-line"></span></div>
+    </section>
+    <section id="oversigt" class="overview" aria-labelledby="overview-title">
+      <div class="section-heading"><div><p class="eyebrow">VÆLG OG UDFORSK</p><h2 id="overview-title">Færdigheder efter klassetrin</h2><p>Et udgangspunkt for planlægning og samtaler om, hvad der skal øves.</p></div><div class="legend"><span class="legend-dot"></span> Færdigheder, der kan øves</div></div>
+      <div id="grade-tabs" class="grade-tabs" aria-label="Vælg klassetrin"></div>
+      <div class="toolbar"><div><h3 id="grade-title">Indlæser ...</h3><p id="result-count" aria-live="polite"></p></div><div class="search-wrap"><label class="sr-only" for="search">Søg i klassens færdigheder</label><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Søg, fx brøker" autocomplete="off"></div></div>
+      <div id="topics" class="topics" aria-live="polite"><p>Indlæser færdigheder ...</p></div>
+      <p id="grade-note" class="context-note" hidden></p>
+      <p class="context-note">Oversigten er et arbejdsredskab. Et punkt viser, hvad man kan øve – ikke om en elev allerede har lært det. <a href="data.json">Åbn alle færdigheder som data</a>.</p>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><div><strong>Matematikfærdigheder</strong><p>Et lille overblik til de store læringsskridt.</p></div><a href="#start">Til toppen ↑</a></div></footer>
+</body>
+</html>
